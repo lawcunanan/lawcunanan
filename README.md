@@ -48,7 +48,7 @@ My life motto — **“Que sera, sera”** (_Whatever will be, will be_) — rem
 
 ## 📊 GitHub Stats
 
-![Lawrence's GitHub stats](https://github-readme-stats.vercel.app/api?username=lawcunanan&show_icons=true&theme=tokyonight)  
+![Lawrence's GitHub stats](https://github-readme-stats-lac.vercel.app/api?username=lawcunanan&show_icons=true&theme=tokyonight) 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=lawcunanan&layout=compact&theme=tokyonight)
 
 ---
