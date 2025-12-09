@@ -50,6 +50,10 @@ My life motto — **“Que sera, sera”** (_Whatever will be, will be_) — rem
 
 ![Lawrence's GitHub stats](https://github-readme-stats-lac.vercel.app/api?username=lawcunanan&show_icons=true&theme=tokyonight)
 
+
+### Profile Views  
+![Profile Views](https://komarev.com/ghpvc/?username=lawcunanan&label=Profile%20Views&color=16cb3e&style=for-the-badge)
+
 ---
 
 ### Connect with Me
@@ -60,5 +64,6 @@ My life motto — **“Que sera, sera”** (_Whatever will be, will be_) — rem
 [![Email](https://img.shields.io/badge/Email-16cb3e?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lawrencecunanan77@gmail.com)
 
 ---
+
 
 _“Que sera, sera — whatever will be, will be.”_
