@@ -1,5 +1,5 @@
 # Hi, I'm **Lawrence S. Cunanan**
-### Aspiring Frontend Developer  
+### Aspiring Full-Stack Developer  
 > I craft responsive, elegant, and user-friendly web & mobile applications.
 
 ---
