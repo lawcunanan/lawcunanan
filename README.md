@@ -1,4 +1,4 @@
-# Hi, I'm **Lawrence S. Cunanan**
+# Hi, I'm **Lawrence Cunanan**
 ### Aspiring Full-Stack Developer  
 > I craft responsive, elegant, and user-friendly web & mobile applications.
 
