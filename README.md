@@ -60,10 +60,10 @@ My life motto — **“Que sera, sera”** (_Whatever will be, will be_) — rem
 
 ### Connect with Me
 
+[![Email](https://img.shields.io/badge/Email-16cb3e?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lawrencecunanan77@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/lawcunanan) 
 [![Portfolio](https://img.shields.io/badge/Portfolio-16cb3e?style=for-the-badge&logo=vercel&logoColor=white)](https://lacunanan.vercel.app/) 
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/lacunanan/) 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOURUSERNAME) 
-[![Email](https://img.shields.io/badge/Email-16cb3e?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lawrencecunanan77@gmail.com)
 
 ---
 
