@@ -6,10 +6,10 @@
 
 ## About Me
 
-I'm an **aspiring frontend developer** passionate about building simple, functional, and intuitive web and mobile experiences.  
-Currently a **4th-year BS Information Technology** student at **National University – Baliwag**, specializing in **Mobile and Web Application Development**.  
+I'm an **aspiring full-stack developer** building simple, functional, and user-focused web and mobile applications.  
+4th-year BSIT student at **National University – Baliwag** specializing in **Mobile and Web App Development**. 
 
-My life motto — **“Que sera, sera”** (_Whatever will be, will be_) — reminds me to stay positive and embrace every challenge.
+**“Que sera, sera”** — stay positive, embrace every challenge.
 
 ---
 
