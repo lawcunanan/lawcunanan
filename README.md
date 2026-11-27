@@ -1,12 +1,12 @@
 # Hi, I'm **Lawrence Cunanan**
-### Aspiring Full-Stack Developer  
+### Full-Stack Developer  
 > I craft responsive, elegant, and user-friendly web & mobile applications.
 
 ---
 
 ## About Me
 
-I'm an **aspiring full-stack developer** building simple, functional, and user-focused web and mobile applications.  
+I'm an **full-stack developer** building simple, functional, and user-focused web and mobile applications.  
 4th-year BSIT student at **National University – Baliwag** specializing in **Mobile and Web App Development**. 
 
 **“Que sera, sera”** — stay positive, embrace every challenge.
